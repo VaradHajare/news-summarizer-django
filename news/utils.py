@@ -11,11 +11,11 @@ from bs4 import BeautifulSoup
 logger = logging.getLogger(__name__)
 
 # News API constants
-NEWS_API_KEY = os.getenv("NEWS_API_KEY", "fc8907db22cd47a0abeb63e50df7bf71")
+NEWS_API_KEY = os.getenv("NEWS_API_KEY", "")
 BASE_URL = "https://newsapi.org/v2/"
 
 # GNews API (free tier - 100 requests/day)
-GNEWS_API_KEY = os.getenv("GNEWS_API_KEY", "7c0d6463f07f0cedc51c83176610572c")
+GNEWS_API_KEY = os.getenv("GNEWS_API_KEY", "")
 GNEWS_BASE_URL = "https://gnews.io/api/v4/"
 
 DEFAULT_TIMEOUT = 10

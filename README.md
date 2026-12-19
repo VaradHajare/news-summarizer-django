@@ -82,10 +82,10 @@ news-summarizer-main\
 
 ## API Keys
 
-The application uses two news APIs:
+The application uses two news APIs. Copy `.env.example` to `.env` and add a key for each:
 
-- **NewsAPI** - Already configured (free tier: 100 requests/day for development)
-- **GNews API** - Get your free key at [gnews.io](https://gnews.io) and update `GNEWS_API_KEY` in `news/utils.py`
+- **NewsAPI** - `NEWS_API_KEY`, free from [newsapi.org](https://newsapi.org) (100 requests/day for development)
+- **GNews API** - `GNEWS_API_KEY`, free from [gnews.io](https://gnews.io)
 
 ## Usage
 
